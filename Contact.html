@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f6fa;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+            letter-spacing: 2px;
+            transition: background 0.5s;
+            height: 100px;
+        }
+        header:hover {
+            background: #ff731d;
+            transform: scale(1.02);
+        }
+        nav button {
+            margin: 0 10px;
+            padding: 0.5rem 1.2rem;
+            border: none;
+            border-radius: 6px;
+            background: #fff;
+            color: #222;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color:white;
+        }
+        div.container 
+            background: rgba(255, 255, 255, 0.85);
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        form {
+            margin-top: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 15px;
+            color: #555;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 1em;
+        }
+        button {
+            margin-top: 20px;
+            background: #0078d7;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 4px;
+            font-size: 1em;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #005fa3;
+        }
+        .contact-info {
+            margin-top: 30px;
+            color: #444;
+            font-size: 0.98em;
+        }
+        footer {
+            background: #222;
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0 1rem 0;
+            margin-top: 2rem;
+        }
+        .footer-social {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 1rem;
+        }
+        .footer-social a {
+            color: #fff;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+        .footer-social a:hover {
+            color: #f39c12;
+        }
+        .footer-social img {
+            vertical-align: middle;
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+        <nav>
+            <button onclick="window.location.href='index.html'">Home</button>
+            <button onclick="window.location.href='About.html'">About</button>
+            <button onclick="window.location.href='Contact.html'">Contact</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Contact Us</h1>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        <div class="contact-info">
+            <p><strong>Email:</strong> suyognikam243@gmail.com</p>
+            <p><strong>Phone:</strong> +91 8766531545</p>
+            <p><strong>Address:</strong> AP-Dahiwadi Tal-Sinnar Dist-Nashik, Maharashtra, India</p>
+        </div>
+    </div>
+
+ <footer>
+        <style>
+            footer {
+                background: #222;
+                color: #fff;
+                text-align: center;
+                padding: 1.5rem 0 1rem 0;
+                margin-top: 2rem;
+            }
+            .footer-social {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 24px;
+                margin-bottom: 1rem;
+            }
+            .footer-social a {
+                color: #fff;
+                text-decoration: none;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                font-size: 1rem;
+                transition: color 0.3s;
+            }
+            .footer-social a:hover {
+                color: #f39c12;
+            }
+            .footer-social img {
+                vertical-align: middle;
+                width: 24px;
+                height: 24px;
+            }
+        </style>
+        <div class="footer-social">
+            <a href="https://www.linkedin.com/in/suyog-nikam" target="_blank">
+                <img src="message.png" alt="LinkedIn"> LinkedIn
+            </a>
+            <a href="https://www.instagram.com/in/suyog_nikam_96k" target="_blank">
+                <img src="instagram.png" alt="Instagram"> Instagram
+            </a>
+            <a href="https://wa.me/8766531545" target="_blank">
+                <img src="whatsapp.png" alt="WhatsApp"> WhatsApp
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
